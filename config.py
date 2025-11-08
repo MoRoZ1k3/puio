@@ -1,0 +1,3 @@
+TOKEN = "7623021703:AAGRfXIGE85TQK2OKdanluYbDgbI2ifVUwE"
+DB_PATH = "events.db"
+DEFAULT_TZ = "Europe/Moscow"
